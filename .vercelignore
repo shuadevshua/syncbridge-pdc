@@ -1,0 +1,13 @@
+frontend/node_modules
+frontend/dist
+frontend/.vercel
+.vercel
+**/__pycache__
+*.pyc
+*.log
+start_ui.bat
+UI_README.md
+HANDOFF.md
+analysis/charts
+benchmarks/results/*.csv
+benchmarks/results/*.log
